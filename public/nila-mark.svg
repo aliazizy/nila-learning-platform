@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <linearGradient id="nilaGrad" x1="20" y1="20" x2="80" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stopColor="#8B5CF6" />
+      <stop offset="50%" stopColor="#6366F1" />
+      <stop offset="100%" stopColor="#4338CA" />
+    </linearGradient>
+    <linearGradient id="nilaSparkGrad" x1="65" y1="10" x2="95" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stopColor="#A78BFA" />
+      <stop offset="100%" stopColor="#6366F1" />
+    </linearGradient>
+  </defs>
+
+  <!-- 'n' Letter Shape -->
+  <!-- Left vertical stem -->
+  <rect x="22" y="36" width="13.5" height="46" rx="6.75" fill="url(#nilaGrad)" />
+
+  <!-- Smooth arch and flicked right leg -->
+  <path d="M32 50 C 32 37, 44 32, 57 32 C 70 32, 74 41, 74 53 L 74 69 C 74 76, 79 81, 85 81 C 88 81, 89.5 79.5, 89.5 76.5 C 89.5 83.5, 82 86, 75 86 C 64 86, 60.5 78, 60.5 69 L 60.5 53 C 60.5 45, 57 43, 50 43 C 41 43, 35 48, 35 57 L 35 76 C 35 80, 31 82, 28 82 L 28 82 C 24 82, 22 79, 22 75 L 22 50 Z" fill="url(#nilaGrad)" />
+
+  <!-- 4-Point Nila Sparkle -->
+  <path d="M80 12 C 80.8 19.2, 86.8 25.2, 94 26 C 86.8 26.8, 80.8 32.8, 80 40 C 79.2 32.8, 73.2 26.8, 66 26 C 73.2 25.2, 79.2 19.2, 80 12 Z" fill="url(#nilaSparkGrad)" />
+</svg>

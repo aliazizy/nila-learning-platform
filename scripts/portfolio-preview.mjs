@@ -1,0 +1,16 @@
+import { mkdtemp, symlink, rm } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join, resolve, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { spawn } from 'node:child_process';
+const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+const temporary = await mkdtemp(join(tmpdir(), 'nila-portfolio-'));
+await symlink(join(root, 'dist'), join(temporary, 'dist'), 'dir');
+const env = { ...process.env, NODE_ENV: 'production', HOST: '127.0.0.1', PORT: process.env.PORT || '8317', ALLOW_DEV_MOCK_AUTH: 'false', EXPOSE_DEV_INVITATION_TOKENS: 'false' };
+for (const key of ['GEMINI_API_KEY', 'MISTRAL_API_KEY', 'GOOGLE_API_KEY', 'GOOGLE_APPLICATION_CREDENTIALS']) delete env[key];
+console.log('Disposable local portfolio preview. No live AI keys; generated records are removed on exit.');
+const child = spawn(process.execPath, [join(temporary, 'dist/server.cjs')], { cwd: temporary, env, stdio: 'inherit' });
+let stopping = false;
+for (const signal of ['SIGINT', 'SIGTERM']) process.on(signal, () => { if (!stopping) { stopping = true; child.kill(signal); } });
+child.on('error', async error => { console.error(error.message); await rm(temporary, { recursive: true, force: true }); process.exitCode = 1; });
+child.on('exit', async code => { await rm(temporary, { recursive: true, force: true }); process.exitCode = code || 0; });

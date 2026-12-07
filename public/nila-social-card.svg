@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="socialBg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stopColor="#0F172A" />
+      <stop offset="60%" stopColor="#1E1B4B" />
+      <stop offset="100%" stopColor="#31104B" />
+    </linearGradient>
+    <linearGradient id="glowGrad" x1="0" y1="0" x2="600" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stopColor="#8B5CF6" stop-opacity="0.35" />
+      <stop offset="100%" stopColor="#4338CA" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="brandGrad" x1="40" y1="40" x2="160" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stopColor="#A78BFA" />
+      <stop offset="50%" stopColor="#818CF8" />
+      <stop offset="100%" stopColor="#6366F1" />
+    </linearGradient>
+    <linearGradient id="sparkGrad" x1="130" y1="20" x2="190" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stopColor="#C4B5FD" />
+      <stop offset="100%" stopColor="#818CF8" />
+    </linearGradient>
+  </defs>
+
+  <!-- Dark Rich Background -->
+  <rect width="1200" height="630" fill="url(#socialBg)" />
+
+  <!-- Ambient Glow -->
+  <circle cx="280" cy="280" r="320" fill="url(#glowGrad)" />
+  <circle cx="950" cy="450" r="260" fill="url(#glowGrad)" />
+
+  <!-- Nila Spark Mark (Large) -->
+  <g transform="translate(140, 160) scale(1.8)">
+    <rect x="22" y="36" width="13.5" height="46" rx="6.75" fill="url(#brandGrad)" />
+    <path d="M32 50 C 32 37, 44 32, 57 32 C 70 32, 74 41, 74 53 L 74 69 C 74 76, 79 81, 85 81 C 88 81, 89.5 79.5, 89.5 76.5 C 89.5 83.5, 82 86, 75 86 C 64 86, 60.5 78, 60.5 69 L 60.5 53 C 60.5 45, 57 43, 50 43 C 41 43, 35 48, 35 57 L 35 76 C 35 80, 31 82, 28 82 L 28 82 C 24 82, 22 79, 22 75 L 22 50 Z" fill="url(#brandGrad)" />
+    <path d="M80 12 C 80.8 19.2, 86.8 25.2, 94 26 C 86.8 26.8, 80.8 32.8, 80 40 C 79.2 32.8, 73.2 26.8, 66 26 C 73.2 25.2, 79.2 19.2, 80 12 Z" fill="url(#sparkGrad)" />
+  </g>
+
+  <!-- Typography -->
+  <text x="350" y="290" font-family="system-ui, -apple-system, sans-serif" font-size="110" font-weight="900" letter-spacing="-3" fill="#FFFFFF">nila</text>
+  
+  <text x="150" y="420" font-family="system-ui, -apple-system, sans-serif" font-size="44" font-weight="700" fill="#E2E8F0">Your personal AI tutor.</text>
+  
+  <text x="150" y="480" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="500" fill="#A5B4FC">Understand more. Remember more. Achieve more.</text>
+  
+  <text x="150" y="550" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="600" letter-spacing="1.5" fill="#818CF8">NILA LEARNING LTD • GCSE BIOLOGY</text>
+</svg>

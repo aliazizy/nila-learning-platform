@@ -1,0 +1,45 @@
+{
+  "name": "nila-learning-platform",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx server.ts",
+    "build": "vite build && esbuild server.ts --bundle --platform=node --format=cjs --packages=external --sourcemap --outfile=dist/server.cjs",
+    "start": "node dist/server.cjs",
+    "preview": "vite preview",
+    "clean": "rm -rf dist server.js",
+    "lint": "tsc --noEmit",
+    "test": "tsx test/auth-security.test.ts && tsx test/public-and-routing.test.ts && tsx test/learner-profile-refactor.test.ts && tsx test/http-security-integrity.test.ts && tsx test/modules-and-shortlinks.test.ts && tsx test/educator-management.test.ts && tsx test/flashcards-and-quizzes.test.ts && tsx test/pupil-layout-and-sidebar.test.ts && tsx test/trusted-knowledge-foundation.test.ts && tsx test/classroom.test.ts && tsx test/governance.test.ts",
+    "typecheck": "tsc --noEmit",
+    "demo:preview": "node scripts/portfolio-preview.mjs"
+  },
+  "dependencies": {
+    "@google/genai": "^2.4.0",
+    "@tailwindcss/vite": "^4.1.14",
+    "@types/canvas-confetti": "^1.9.0",
+    "@vitejs/plugin-react": "^5.0.4",
+    "canvas-confetti": "^1.9.4",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "lucide-react": "^0.546.0",
+    "motion": "^12.23.24",
+    "pdf-parse": "^2.4.5",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "vite": "^6.2.3"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.14.0",
+    "autoprefixer": "^10.4.21",
+    "esbuild": "^0.25.0",
+    "tailwindcss": "^4.1.14",
+    "tsx": "^4.21.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.3"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

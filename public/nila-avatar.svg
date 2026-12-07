@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <linearGradient id="avatarBgGrad" x1="0" y1="0" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stopColor="#7C3AED" />
+      <stop offset="50%" stopColor="#6366F1" />
+      <stop offset="100%" stopColor="#3730A3" />
+    </linearGradient>
+  </defs>
+
+  <!-- Circular Avatar Background -->
+  <circle cx="50" cy="50" r="50" fill="url(#avatarBgGrad)" />
+
+  <!-- White Nila Mark -->
+  <!-- Left vertical stem -->
+  <rect x="25" y="38" width="12" height="40" rx="6" fill="#FFFFFF" />
+
+  <!-- Arch and flicked leg -->
+  <path d="M34 50 C 34 38, 44 34, 55 34 C 66 34, 70 41, 70 52 L 70 65 C 70 71, 74 75, 79 75 C 81.5 75, 82.5 74, 82.5 71.5 C 82.5 77.5, 76.5 80, 71 80 C 61 80, 58 73, 58 65 L 58 52 C 58 45, 55 43, 49 43 C 41 43, 36 47, 36 55 L 36 71 C 36 74.5, 33 76, 30 76 C 26.5 76, 25 73.5, 25 70 L 25 50 Z" fill="#FFFFFF" />
+
+  <!-- Nila Sparkle -->
+  <path d="M75 16 C 75.8 22.4, 81 27.6, 87.5 28.5 C 81 29.4, 75.8 34.6, 75 41 C 74.2 34.6, 69 29.4, 62.5 28.5 C 69 27.6, 74.2 22.4, 75 16 Z" fill="#FFFFFF" />
+</svg>
