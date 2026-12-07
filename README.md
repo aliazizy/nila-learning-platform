@@ -4,8 +4,6 @@ A React/TypeScript and Node/Express learning-platform prototype combining learne
 
 The portfolio focus is **how authority and evidence are handled**: which learner a person can access, which content can be retrieved, who can publish resources, and what an assessment reveals before submission.
 
-**MIT-licensed portfolio demonstration.** Use fictional demonstration accounts only. This is not a live school, safeguarding service or independently certified product. Curriculum labels and sample grades do not establish accreditation, complete syllabus coverage or measured learning outcomes. The author has confirmed ownership and authorized this public release.
-
 ## Screenshots
 
 ### Learner dashboard
@@ -183,3 +181,7 @@ scripts/portfolio-preview.mjs  Disposable local preview
 ## Ownership and license
 
 The author confirmed ownership of the code and included learning content and authorized publication under the [MIT License](LICENSE). This release uses a fresh repository and excludes the original saved records and Git history. Dependency licenses continue to apply independently.
+
+## Project scope and limitations
+
+**MIT-licensed portfolio demonstration.** Use fictional demonstration accounts only. This is not a live school, safeguarding service or independently certified product. Curriculum labels and sample grades do not establish accreditation, complete syllabus coverage or measured learning outcomes. The author has confirmed ownership and authorized this public release.
